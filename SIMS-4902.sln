@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SIMS-4902", "SIMS-4902\SIMS-4902.csproj", "{4E06157E-B859-495A-8ED8-3CFA7494C77C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SIMS.Tests", "SIMS.Tests\SIMS.Tests.csproj", "{C7256097-AA93-4BAA-8DFB-BCEFAE95CC6E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E06157E-B859-495A-8ED8-3CFA7494C77C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E06157E-B859-495A-8ED8-3CFA7494C77C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E06157E-B859-495A-8ED8-3CFA7494C77C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E06157E-B859-495A-8ED8-3CFA7494C77C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7256097-AA93-4BAA-8DFB-BCEFAE95CC6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7256097-AA93-4BAA-8DFB-BCEFAE95CC6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7256097-AA93-4BAA-8DFB-BCEFAE95CC6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7256097-AA93-4BAA-8DFB-BCEFAE95CC6E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1577BC38-13D7-4C70-A839-388427336946}
+	EndGlobalSection
+EndGlobal
